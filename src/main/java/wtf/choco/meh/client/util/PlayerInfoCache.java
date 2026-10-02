@@ -3,11 +3,11 @@ package wtf.choco.meh.client.util;
 import com.google.common.cache.CacheBuilder;
 import com.google.common.cache.CacheLoader;
 import com.google.common.cache.LoadingCache;
-import com.mojang.authlib.yggdrasil.ProfileResult;
 
 import java.time.Duration;
 import java.util.UUID;
 
+import com.mojang.authlib.services.ProfileResult;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.multiplayer.PlayerInfo;
 
